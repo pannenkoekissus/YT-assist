@@ -1,4 +1,4 @@
-This is an extension for downloading youtube video's. It uses yt-dlp. 
+This is an extension for downloading youtube video's. It uses yt-dlp. Only for windows
 Setup:
 clone the repo
 go to a chromium based browser (chrome, brave, opera etc.)
